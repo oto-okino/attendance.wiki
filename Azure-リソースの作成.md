@@ -1,1 +1,0 @@
-1. Azure App Service + データベースの作成
